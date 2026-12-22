@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Matteo</h1>
 <h3 align="center">I'm a Computer Science student at Le Mans Université focused on Machine Learning, I enjoy experimenting with AI models.</h3>
 
-- 📫 How to reach me **nolletmatteo@gmail.com or on https://www.linkedin.com/in/matteo-nollet**
+- 📫 How to reach me: **nolletmatteo@gmail.com or on https://www.linkedin.com/in/matteo-nollet**
 
 <h3 align="left">🧠 AI & Data Science</h3>
 <p align="left">
