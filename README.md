@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm Matteo</h1>
 <h3 align="center">I'm a Computer Science student at Le Mans Université focused on Machine Learning, I enjoy experimenting with AI models.</h3>
 
-- 🔭 I’m currently working on ****real-time puzzle solving assistant** and training a **Reinforcement Learning agent** to play Super Mario Bros.**
-
-- 🌱 I’m currently deepening my knowledge in ****Deep Learning & RL**, and exploring **Model Deployment** (FastAPI, Docker).**
-
 - 📫 How to reach me **nolletmatteo@gmail.com or on https://www.linkedin.com/in/matteo-nollet**
 
 <h3 align="left">🧠 AI & Data Science</h3>
